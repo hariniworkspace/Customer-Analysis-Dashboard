@@ -45,20 +45,21 @@ Generate actionable insights to help businesses improve customer satisfaction an
 ### 1. Customer Churn Dashboard
 
 Provides an overview of customer churn, retention patterns, and important business metrics.
-<img width="1285" height="729" alt="image" src="https://github.com/user-attachments/assets/fef65b7f-92e5-4fa5-abdf-62c60b04c608" />
+<img width="1327" height="735" alt="image" src="https://github.com/user-attachments/assets/d2125f45-e063-41a5-8164-c14e4f11d9f7" />
 
 
 
 ### 2. Key Business Insights
 
 Highlights important findings and customer behavior patterns derived from the analysis.
-<img width="1285" height="726" alt="image" src="https://github.com/user-attachments/assets/fee91a44-db4a-4b6b-ab60-c611ec5cde6e" />
+
 
 
 
 ### 3. Customer Risk Analysis
 
 Analyzes customer risk patterns to help identify segments that may require retention-focused attention.
+<img width="1327" height="735" alt="image" src="https://github.com/user-attachments/assets/b166b69f-1de8-42fa-b26e-5e2ccf28cb50" />
 
 
 ## 💡 Key Business Benefits
