@@ -17,7 +17,8 @@ Analyze customer churn rates, retention patterns, and customer attrition trends 
 📌 **Customer Segmentation**
 
 Group customers based on demographics, services, contract types, and purchasing behavior to identify meaningful customer segments.
-<img width="1285" height="726" alt="image" src="https://github.com/user-attachments/assets/fee91a44-db4a-4b6b-ab60-c611ec5cde6e" />
+<img width="1327" height="735" alt="image" src="https://github.com/user-attachments/assets/d2125f45-e063-41a5-8164-c14e4f11d9f7" />
+
 
 
 📌 **Customer Risk Analysis**
