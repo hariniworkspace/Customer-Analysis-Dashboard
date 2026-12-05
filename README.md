@@ -12,9 +12,13 @@ The project transforms raw customer data into interactive dashboards that help b
 
 Analyze customer churn rates, retention patterns, and customer attrition trends to understand business performance.
 
+
+
 📌 **Customer Segmentation**
 
 Group customers based on demographics, services, contract types, and purchasing behavior to identify meaningful customer segments.
+<img width="1285" height="726" alt="image" src="https://github.com/user-attachments/assets/fee91a44-db4a-4b6b-ab60-c611ec5cde6e" />
+
 
 📌 **Customer Risk Analysis**
 
@@ -40,20 +44,21 @@ Generate actionable insights to help businesses improve customer satisfaction an
 ### 1. Customer Churn Dashboard
 
 Provides an overview of customer churn, retention patterns, and important business metrics.
+<img width="1285" height="729" alt="image" src="https://github.com/user-attachments/assets/fef65b7f-92e5-4fa5-abdf-62c60b04c608" />
 
-![Customer Churn Dashboard](https://private-user-images.githubusercontent.com/151017676/294774329-e91b9651-b26e-4ca0-af99-feb91311f5dd.png)
+
 
 ### 2. Key Business Insights
 
 Highlights important findings and customer behavior patterns derived from the analysis.
+<img width="1285" height="726" alt="image" src="https://github.com/user-attachments/assets/fee91a44-db4a-4b6b-ab60-c611ec5cde6e" />
 
-![Key Insights](https://private-user-images.githubusercontent.com/151017676/294774967-af60d484-23ad-4c03-ad5a-fc9af7ea0af4.png)
+
 
 ### 3. Customer Risk Analysis
 
 Analyzes customer risk patterns to help identify segments that may require retention-focused attention.
 
-![Customer Risk Analysis](https://private-user-images.githubusercontent.com/151017676/294774545-17438de8-0003-488f-8c98-5e2e918bd4b7.png)
 
 ## 💡 Key Business Benefits
 
